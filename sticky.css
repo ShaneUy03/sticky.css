@@ -1,0 +1,5 @@
+.sticky-scroll {
+  position: sticky;
+  top: 100px; /* Adjust based on your layout */
+  z-index: 10;
+}
